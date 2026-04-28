@@ -1,0 +1,21 @@
+bibentry(
+  bibtype = "Article",
+  title = "Modeling, inference, and prediction in mobility-based compartmental models for epidemiology",
+  author = c(
+    person("Ning", "Jiang"),
+    person("Weiqi", "Chu"),
+    person("Yao", "Li")
+  ),
+  journal = "SIAM Journal on Applied Mathematics",
+  year = "2025",
+  volume = "85",
+  number = "5",
+  pages = "2355--2375",
+  doi = "10.1137/24M1691557",
+  textVersion = paste(
+    "Jiang, N., Chu, W., and Li, Y. (2025).",
+    "Modeling, inference, and prediction in mobility-based compartmental models for epidemiology.",
+    "SIAM Journal on Applied Mathematics, 85(5), 2355--2375,",
+    "doi:10.1137/24M1691557."
+  )
+)
